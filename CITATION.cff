@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset in research, articles, or calculator evaluations, please cite BaziFate as below."
+type: dataset
+title: "BaziFate 65-Case True Solar Time & Historical DST BaZi Benchmark Dataset"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: "CC-BY-4.0"
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+url: "https://bazifate.org/verify"
+repository-code: "https://github.com/bazifate/bazi-true-solar-time-benchmark"
+authors:
+  - name: "BaziFate Research"
+    website: "https://bazifate.org"
+abstract: >-
+  An open 65-case astronomical Four Pillars of Destiny (BaZi) benchmark dataset
+  evaluating True Solar Time calibration (Spencer 1971 Equation of Time and
+  longitude offset), historical IANA tzdb Daylight Saving Time offsets, exact
+  UTC+8 JieQi solar-term boundaries (including LiChun), Early/Late Rat Hour
+  day-boundary conventions, and the 3-pillar unknown-hour standard.
+keywords:
+  - bazi
+  - four-pillars-of-destiny
+  - true-solar-time
+  - equation-of-time
+  - historical-dst
+  - jieqi
+  - lichun
+  - benchmark-dataset
+preferred-citation:
+  type: data
+  title: "BaziFate True Solar Time & Historical DST Four-Pillars (BaZi) Open Benchmark Dataset"
+  authors:
+    - name: "BaziFate Research"
+      website: "https://bazifate.org"
+  year: 2026
+  version: "1.0.0"
+  license: "CC-BY-4.0"
+  url: "https://bazifate.org/verify"
+  repository-code: "https://github.com/bazifate/bazi-true-solar-time-benchmark"
+references:
+  - type: website
+    title: "How BaziFate Calculates a True Solar Time Chart"
+    url: "https://bazifate.org/methodology"
+    authors:
+      - name: "BaziFate Research"
+  - type: data
+    title: "BaZi reference charts"
+    url: "https://getwuway.com/reference-charts"
+    authors:
+      - name: "WuWay"
+  - type: software
+    title: "Bazi Atlas Engine"
+    url: "https://github.com/bazi-atlas/bazi-engine"
+    authors:
+      - family-names: "Lei"
+        given-names: "Zhifeng"

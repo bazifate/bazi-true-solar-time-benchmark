@@ -1,0 +1,58 @@
+Creative Commons Attribution 4.0 International Public License (CC BY 4.0)
+==========================================================================
+
+Copyright (c) 2026 BaziFate (https://bazifate.org/verify)
+
+This dataset compilation, schema specification, original technical verification
+notes, documentation, and validation script are licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format for any
+    purpose, even commercially.
+  - Adapt — remix, transform, and build upon the material for any purpose, even
+    commercially.
+
+Under the following terms:
+  - Attribution — You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made. Please attribute as:
+
+      BaziFate (https://bazifate.org/verify), "BaziFate 65-Case True Solar Time
+      & Historical DST BaZi Benchmark Dataset (v1.0.0)", CC BY 4.0.
+
+Full legal text:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+--------------------------------------------------------------------------
+Upstream Third-Party Attribution Notices
+--------------------------------------------------------------------------
+
+1. WuWay Reference Charts (cases wuway-1 through wuway-30)
+   Attribution: WuWay, "BaZi reference charts", https://getwuway.com/reference-charts
+   Source commit: dc9cef3fa0b2f7edaac440f722c8595a9cb1ce2a
+   License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+2. Bazi Atlas Engine Test Fixtures (cases atlas-*)
+   Copyright (c) 2026 雷志锋 (Lei Zhifeng / hawkinglei)
+   Source: https://github.com/bazi-atlas/bazi-engine
+   Source commit: d494d532cf2f71eb716571956b10255021c24b33
+   License: MIT License
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+   THE SOFTWARE.

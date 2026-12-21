@@ -1,0 +1,108 @@
+{
+  "profile": "data-package",
+  "name": "bazi-true-solar-time-benchmark-v1",
+  "title": "BaziFate 65-Case True Solar Time & Historical DST BaZi Benchmark Dataset",
+  "description": "Open 65-case astronomical BaZi benchmark covering IANA tzdb historical DST, Spencer (1971) Equation of Time, longitude True Solar Time, LiChun & JieQi solar-term boundaries, Early/Late Rat Hour conventions, and the 3-pillar unknown-hour standard.",
+  "version": "1.0.0",
+  "homepage": "https://bazifate.org/verify",
+  "repository": "https://github.com/bazifate/bazi-true-solar-time-benchmark",
+  "created": "2026-12-21",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "BaziFate Research",
+      "role": "publisher",
+      "path": "https://bazifate.org"
+    }
+  ],
+  "sources": [
+    {
+      "title": "WuWay, \"BaZi reference charts\"",
+      "path": "https://getwuway.com/reference-charts"
+    },
+    {
+      "title": "Bazi Atlas Engine (Copyright (c) 2026 雷志锋 / Lei Zhifeng)",
+      "path": "https://github.com/bazi-atlas/bazi-engine"
+    }
+  ],
+  "keywords": [
+    "bazi",
+    "four-pillars",
+    "true-solar-time",
+    "equation-of-time",
+    "historical-dst",
+    "jieqi",
+    "lichun",
+    "astronomical-calendar",
+    "benchmark"
+  ],
+  "resources": [
+    {
+      "name": "bazi-true-solar-time-benchmark-v1-csv",
+      "title": "BaziFate 65-Case True Solar Time Benchmark (CSV)",
+      "path": "dataset/bazi-true-solar-time-benchmark-v1.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 33795,
+      "hash": "sha256:d083580c4a6b805951c695708b2897ec732be105c7b5c018343cf144e77c0fb2",
+      "schema": {
+        "primaryKey": "case_id",
+        "missingValues": [""],
+        "fields": [
+          { "name": "case_id", "type": "string", "constraints": { "required": true, "unique": true } },
+          { "name": "source_dataset", "type": "string", "constraints": { "required": true, "enum": ["wuway", "atlas"] } },
+          { "name": "source_case_id", "type": "string", "constraints": { "required": true } },
+          { "name": "category", "type": "string", "constraints": { "required": true } },
+          { "name": "civil_birth_date", "type": "date", "format": "%Y-%m-%d", "constraints": { "required": true } },
+          { "name": "civil_birth_time", "type": "string" },
+          { "name": "civil_birth_datetime", "type": "string", "constraints": { "required": true } },
+          { "name": "birth_city", "type": "string" },
+          { "name": "latitude", "type": "number" },
+          { "name": "longitude", "type": "number", "constraints": { "required": true } },
+          { "name": "iana_timezone", "type": "string" },
+          { "name": "utc_offset_minutes", "type": "integer", "constraints": { "required": true } },
+          { "name": "dst_active", "type": "boolean", "constraints": { "required": true } },
+          { "name": "dst_offset_minutes", "type": "integer", "constraints": { "required": true } },
+          { "name": "rat_hour_rule", "type": "string", "constraints": { "required": true, "enum": ["next_day", "split"] } },
+          { "name": "unknown_hour", "type": "boolean", "constraints": { "required": true } },
+          { "name": "longitude_offset_minutes", "type": "number" },
+          { "name": "equation_of_time_minutes", "type": "number" },
+          { "name": "true_solar_correction_minutes", "type": "number" },
+          { "name": "true_solar_datetime", "type": "string" },
+          { "name": "upstream_reference_true_solar_datetime", "type": "string" },
+          { "name": "expected_year_pillar", "type": "string", "constraints": { "required": true } },
+          { "name": "expected_month_pillar", "type": "string", "constraints": { "required": true } },
+          { "name": "expected_day_pillar", "type": "string", "constraints": { "required": true } },
+          { "name": "expected_hour_pillar", "type": "string" },
+          { "name": "bazifate_year_pillar", "type": "string", "constraints": { "required": true } },
+          { "name": "bazifate_month_pillar", "type": "string", "constraints": { "required": true } },
+          { "name": "bazifate_day_pillar", "type": "string", "constraints": { "required": true } },
+          { "name": "bazifate_hour_pillar", "type": "string" },
+          { "name": "verification_status", "type": "string", "constraints": { "required": true, "enum": ["match", "explained_convention_diff"] } },
+          { "name": "governing_solar_term", "type": "string", "constraints": { "required": true } },
+          { "name": "governing_solar_term_utc8", "type": "string", "constraints": { "required": true } },
+          { "name": "verification_note", "type": "string", "constraints": { "required": true } }
+        ]
+      }
+    },
+    {
+      "name": "bazi-true-solar-time-benchmark-v1-json",
+      "title": "BaziFate 65-Case True Solar Time Benchmark (JSON)",
+      "path": "dataset/bazi-true-solar-time-benchmark-v1.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 101628,
+      "hash": "sha256:11a86909aecb509fcd5fba9adf4628172268288673feb00434a96c793edebb7b"
+    }
+  ]
+}
